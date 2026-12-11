@@ -1,0 +1,175 @@
+:root {
+  --primary: #1f5fa8;
+  --primary-dark: #164a85;
+  --accent: #f0a202;
+  --text: #1d2733;
+  --muted: #5f6b7a;
+  --bg: #ffffff;
+  --bg-alt: #f3f6fa;
+  --border: #d5dde8;
+  --error: #c62828;
+  --ok: #2e7d32;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Malgun Gothic", "맑은 고딕", system-ui, sans-serif;
+  /* 4050 가독성을 위해 기본 글자 크기를 크게 잡습니다. */
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 640px; }
+
+h1 { font-size: 2.2rem; line-height: 1.35; margin: 0.4em 0; }
+h2 { font-size: 1.7rem; margin: 0 0 0.4em; }
+.section { padding: 56px 0; }
+.section-alt { background: var(--bg-alt); }
+.section-desc { color: var(--muted); margin-top: 0; }
+.muted { color: var(--muted); }
+
+/* 상단 바 */
+.site-header {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  z-index: 10;
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { font-weight: 700; font-size: 1.3rem; color: var(--primary); }
+
+/* 히어로 */
+.hero {
+  padding: 72px 0 64px;
+  background: linear-gradient(135deg, #eaf2fb 0%, #ffffff 100%);
+}
+.eyebrow { color: var(--primary); font-weight: 700; margin: 0; }
+.lead { font-size: 1.15rem; color: var(--muted); margin: 0 0 1.6em; }
+
+/* 버튼 */
+.btn {
+  display: inline-block;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+.btn:hover { background: var(--primary-dark); }
+.btn:disabled { background: #9aa8b8; cursor: not-allowed; }
+.btn-large { padding: 16px 32px; font-size: 1.2rem; font-weight: 700; }
+.btn-small { padding: 8px 14px; font-size: 0.95rem; }
+.btn-full { width: 100%; }
+
+/* 기수 카드 */
+.cohort-list { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.cohort-card {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  background: #fff;
+}
+.cohort-card h3 { margin: 0 0 8px; font-size: 1.3rem; }
+.cohort-card p { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  background: var(--accent);
+  color: #1d2733;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 2px 12px;
+  font-size: 0.95rem;
+}
+
+/* 커리큘럼 */
+.curriculum-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 14px;
+}
+.week-card {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+}
+.week-no {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 12px;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+.week-card h3 { margin: 0 0 4px; font-size: 1.25rem; }
+.week-card p { margin: 2px 0; }
+.deliverable { color: var(--primary-dark); font-weight: 700; }
+
+/* 신청 폼 */
+.apply-form {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  display: grid;
+  gap: 20px;
+}
+.field { border: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.field > span, .field legend { font-weight: 700; padding: 0; }
+.field legend { margin-bottom: 4px; }
+input[type="text"], input[type="tel"], select {
+  font: inherit;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  width: 100%;
+}
+input:focus, select:focus, button:focus-visible, a:focus-visible {
+  outline: 3px solid #9cc3ec;
+  outline-offset: 2px;
+}
+.choice-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.choice-col { display: grid; gap: 10px; }
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 8px 4px;
+}
+.choice input { width: 20px; height: 20px; flex-shrink: 0; }
+.consent { font-size: 0.95rem; color: var(--muted); align-items: flex-start; }
+.form-message { margin: 0; font-weight: 700; min-height: 1.7em; }
+.form-message.error { color: var(--error); }
+.form-message.ok { color: var(--ok); }
+
+/* 푸터 */
+.site-footer { padding: 28px 0; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--border); }
+
+/* 모바일 */
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  h1 { font-size: 1.8rem; }
+  h2 { font-size: 1.45rem; }
+  .hero { padding: 48px 0 40px; }
+  .apply-form { padding: 20px; }
+  .week-card { grid-template-columns: 56px 1fr; padding: 14px; }
+  .week-no { font-size: 1.1rem; }
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4050 AI 업무 루틴 8주 과정 | myAIEdu</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <span class="logo">myAIEdu</span>
+      <a class="btn btn-small" href="#apply">수강 신청</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. 히어로: 한 줄 소개와 핵심 가치 -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">업무 경험이 많은 4050을 위한 AI 교육</p>
+        <h1>장사와 업무 노하우에<br />AI를 더하는 8주</h1>
+        <p class="lead">
+          배운 내용을 바로 업무에 쓰고, 끝나면 나만의 결과물과 업무 루틴을 손에 남깁니다.
+        </p>
+        <a class="btn btn-large" href="#apply">지금 신청하기</a>
+      </div>
+    </section>
+
+    <!-- 2. 기수 정보 -->
+    <section class="section">
+      <div class="container">
+        <h2>모집 중인 기수</h2>
+        <div id="cohort-list" class="cohort-list">
+          <p class="muted">모집 정보를 불러오는 중입니다...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 8주 커리큘럼 -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2>8주 커리큘럼</h2>
+        <p class="section-desc">AI 기초부터 나만의 업무 루틴 발표까지, 주차마다 결과물이 남습니다.</p>
+        <ol id="curriculum-list" class="curriculum-list">
+          <li class="muted">커리큘럼을 불러오는 중입니다...</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. 수강 신청 폼 -->
+    <section id="apply" class="section">
+      <div class="container narrow">
+        <h2>수강 신청</h2>
+        <p class="section-desc">신청 정보는 과정 안내와 연락 목적으로만 사용합니다.</p>
+
+        <form id="apply-form" class="apply-form" novalidate>
+          <label class="field">
+            <span>기수 선택</span>
+            <select id="cohort" name="cohort_id" required>
+              <option value="">불러오는 중...</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>이름</span>
+            <input type="text" name="name" maxlength="30" required placeholder="예: 홍길동" />
+          </label>
+
+          <label class="field">
+            <span>휴대폰 번호</span>
+            <input type="tel" name="phone" maxlength="20" required placeholder="010-0000-0000" />
+          </label>
+
+          <fieldset class="field">
+            <legend>연령대</legend>
+            <div class="choice-row">
+              <label class="choice"><input type="radio" name="age_group" value="40대" required /> 40대</label>
+              <label class="choice"><input type="radio" name="age_group" value="50대" /> 50대</label>
+              <label class="choice"><input type="radio" name="age_group" value="기타" /> 기타</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>나의 상황</legend>
+            <div class="choice-col">
+              <label class="choice"><input type="radio" name="persona" value="manager" required /> 회사에서 업무를 맡고 있습니다 (직장인)</label>
+              <label class="choice"><input type="radio" name="persona" value="business_owner" /> 가게나 사업을 운영합니다 (자영업자)</label>
+              <label class="choice"><input type="radio" name="persona" value="other" /> 그 밖의 경우</label>
+            </div>
+          </fieldset>
+
+          <label class="choice consent">
+            <input type="checkbox" name="consent" required />
+            <span>개인정보 수집·이용에 동의합니다. (목적: 과정 안내 및 연락, 보관: 과정 종료 후 1년)</span>
+          </label>
+
+          <button type="submit" class="btn btn-large btn-full" id="submit-btn">신청하기</button>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© myAIEdu · 4050 AI 업무 루틴 과정 (기획 초안, 가격과 일정은 추후 확정)</p>
+    </div>
+  </footer>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

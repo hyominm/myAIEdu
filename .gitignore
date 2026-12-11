@@ -1,0 +1,17 @@
+# 가상환경 (각자 PC에서 requirements.txt로 다시 만듭니다)
+.venv/
+
+# 파이썬 캐시와 테스트 캐시
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 실제 데이터베이스. 수강 신청자의 이름과 휴대폰 번호가 평문으로 들어 있으므로 절대 올리지 않습니다.
+*.db
+*.sqlite
+*.sqlite3
+
+# 환경변수와 개인 설정 (비밀 값이 들어갈 수 있음)
+.env
+.env.*
+.claude/settings.local.json
